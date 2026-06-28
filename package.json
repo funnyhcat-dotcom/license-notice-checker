@@ -1,0 +1,21 @@
+{
+  "name": "license-notice-checker",
+  "version": "0.1.0",
+  "description": "Check LICENSE, package metadata, and source notice consistency.",
+  "type": "module",
+  "bin": {
+    "license-notice-checker": "bin/license-notice-checker.js",
+    "license-check-lite": "bin/license-notice-checker.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/license-notice-checker.js --help && node bin/license-notice-checker.js examples/good && node bin/license-notice-checker.js examples/bad --format json > /tmp/license-notice-checker.json && node -e \"JSON.parse(require('fs').readFileSync('/tmp/license-notice-checker.json','utf8'))\""
+  },
+  "keywords": ["license", "notice", "copyright", "cli", "open-source", "developer-tools", "compliance"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/license-notice-checker.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/license-notice-checker/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/license-notice-checker#readme"
+}
